@@ -1,0 +1,41 @@
+Introduction to VLSI
+VLSI stands for Very Large Scale Integration. It is the process of integrating thousands or millions of transistors into a single integrated circuit (IC).
+
+VLSI technology is used in microprocessors, memory chips, digital circuits, and electronic devices.
+
+Advantages of VLSI:
+- Small chip size.
+- High speed.
+- Low power consumption.
+- High reliability.
+- Reduced manufacturing cost per function.
+
+Logic Gates Explanation
+
+Logic gates are the basic building blocks of digital electronic circuits. They perform logical operations on binary inputs (0 and 1).
+Gate	Function
+AND	Output 1 when both inputs are 1
+OR	Output 1 when any input is 1
+NOT	Produces the complement of input
+NAND	Complement of AND
+NOR	Complement of OR
+XOR	Output 1 when inputs are different
+
+Simulation Observations
+
+The following observations were made during the simulation:
+1. AND gate produces HIGH output when both inputs are HIGH.
+2. OR gate produces HIGH output when at least one input is HIGH.
+3. NOT gate produces the inverse of the input.
+4. NAND gate produces LOW output only when both inputs are HIGH.
+5. NOR gate produces HIGH output only when both inputs are LOW.
+6. XOR gate produces HIGH output when the inputs are different.
+7. Half Adder produces Sum and Carry outputs according to binary addition.
+All simulated outputs were verified with their respective truth tables.
+
+Conclusion
+The six basic logic gates (AND, OR, NOT, NAND, NOR, and XOR) were successfully designed and simulated using Verilog HDL. Their outputs were verified using testbench programs and waveform analysis.
+
+The Half Adder circuit was also designed and simulated using XOR and AND gates. The Sum and Carry outputs were verified successfully.
+
+Thus, the basic concepts of VLSI design and digital circuit simulation were studied and understood.
